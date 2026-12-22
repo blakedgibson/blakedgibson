@@ -1,6 +1,10 @@
-### Hi, I'm Blake 👋
+### Hi, I'm Blake Gibson 👋
 
 I build things people can play with.
+
+I study Management Information Systems at UT Austin and I'm working on the CS department's Programming and Computation Certificate. I graduate in May 2028.
+
+**I'm looking for a Summer 2027 software engineering internship.** Reach me on [LinkedIn](https://www.linkedin.com/in/blakegibson/).
 
 ---
 
